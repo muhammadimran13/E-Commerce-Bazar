@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ecom Bazar</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="app-header">
+    <div class="brand" onclick="navigateTo('#/')">
+      <span class="brand-logo">🛒</span>
+      <div>
+        <p class="brand-title">Ecom Bazar</p>
+        <p class="brand-tagline">Smart shopping made simple</p>
+      </div>
+    </div>
+    <div class="cart-pill" onclick="navigateTo('#/cart')">
+      <span>Cart</span>
+      <span id="cart-count" class="cart-count">0</span>
+    </div>
+  </header>
+
+  <main id="app-root"></main>
+
+  <footer class="app-footer">
+    <div class="footer-grid">
+      <div>
+        <p class="brand-title">Ecom Bazar</p>
+        <p>Your neighborhood marketplace for gadgets, style, and home vibes.</p>
+      </div>
+      <div>
+        <p class="footer-heading">Explore</p>
+        <a href="#/">Shop</a>
+        <a href="#/cart">Cart</a>
+        <a href="#/checkout">Checkout</a>
+      </div>
+      <div>
+        <p class="footer-heading">Support</p>
+        <a href="mailto:support@ecombazar.demo">Email</a>
+        <a href="#">FAQs</a>
+        <a href="#">Shipping</a>
+      </div>
+    </div>
+    <p class="footer-note">Crafted for demo purposes • No real purchases</p>
+  </footer>
+
+  <script src="app.js" type="module"></script>
+</body>
+</html>
+
